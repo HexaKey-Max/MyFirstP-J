@@ -1,2 +1,2 @@
 # MyFirstP-J
-God luck me?
+Good luck me?
